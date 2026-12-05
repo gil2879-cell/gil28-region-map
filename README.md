@@ -1,1 +1,1 @@
-# kyiv-region-map.
+# kyiv-region-map
